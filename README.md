@@ -153,3 +153,11 @@ This checks the published R-013 result arithmetic and the hashes of tracked disc
 It does **not** rerun the private research simulation or establish production correctness.
 
 See [Project Relationships](docs/PROJECT_RELATIONSHIPS.md) for how Brain AI differs from AAK and Agent Security Lab.
+
+### Run the public synthetic benchmark
+
+```bash
+python scripts/synthetic_evidence_benchmark.py
+```
+
+Eight fixed fictional cases compare a first-report baseline with a simple provenance-and-agreement rule. The baseline resolves 7/8 (4 wrong); the agreement rule resolves 2/8 (0 wrong), abstaining on 6/8. The fixtures are illustrative, not a held-out evaluation. Lower error here trades off against coverage; these results neither reproduce R-013 nor measure the private Brain-AI core.
