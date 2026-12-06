@@ -23,3 +23,6 @@ jobs:
 
       - name: Verify published evidence and manifest
         run: python scripts/verify_public_evidence.py
+
+      - name: Run public synthetic benchmark
+        run: python scripts/synthetic_evidence_benchmark.py
