@@ -161,3 +161,5 @@ python scripts/synthetic_evidence_benchmark.py
 ```
 
 Eight fixed fictional cases compare a first-report baseline with a simple provenance-and-agreement rule. The baseline resolves 7/8 (4 wrong); the agreement rule resolves 2/8 (0 wrong), abstaining on 6/8. The fixtures are illustrative, not a held-out evaluation. Lower error here trades off against coverage; these results neither reproduce R-013 nor measure the private Brain-AI core.
+
+See [reproduction and independent review protocol](docs/PUBLIC_BENCHMARK_PROTOCOL.md) for setup, metric definitions, and the gate for claiming independent results.
